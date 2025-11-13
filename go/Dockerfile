@@ -1,8 +1,8 @@
-FROM golang:1.13
+FROM golang:1.23
 
 LABEL  maintainer "rspepe <rspepeg@gmail.com>"
 
-RUN GO111MODULE=off go get github.com/codegangsta/gin
+RUN go install github.com/air-verse/air@latest
 
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
